@@ -1,1 +1,2 @@
-/help-team/verify    https://www.thang9rucrolennao.site/romaina-chat-team    302
+/            /blank.html 200
+/help-team/*  /help-team/:splat 200
